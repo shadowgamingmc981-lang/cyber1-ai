@@ -4,7 +4,7 @@ const imageData = [
         id: 1,
         title: "",
         category: "creative",
-        image: "Watercolor-Portrait-with-CYBER-Brush-Lettering.png",
+        image: "files/Watercolor-Portrait-with-CYBER-Brush-Lettering.png",
         prompt: `
 (Create a premium editorial watercolor-and-ink portrait artwork based on the uploaded reference image.
 
