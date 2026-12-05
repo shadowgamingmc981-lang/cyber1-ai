@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover beautiful AI images and ready-to-use AI prompts.">
+    <title>CYBER AI - AI Image Prompts</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">CYBER<span>AI</span></a>
+
+        <nav class="nav-links">
+            <a href="#" class="active">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#categories">Categories</a>
+        </nav>
+
+        <a href="#explore" class="nav-button">Explore Prompts ↗</a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="hero-tag">✦ THE AI PROMPT COLLECTION</div>
+
+                <h1>Imagine it.<br>
+                    <span>Create it.</span>
+                </h1>
+
+                <p>
+                    Discover stunning AI images and copy their
+                    prompts to create your own amazing visuals.
+                </p>
+
+                <a href="#explore" class="hero-button">
+                    Explore Gallery <span>→</span>
+                </a>
+
+                <div class="hero-stats">
+                    <div><strong id="statPrompts">9</strong><small>AI Prompts</small></div>
+                    <div><strong id="statCategories">5</strong><small>Categories</small></div>
+                    <div><strong>Free</strong><small>To Explore</small></div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700"
+                     alt="AI portrait inspiration">
+                <div class="floating-card">
+                    <span>✦</span>
+                    <div>
+                        <strong>Creative Inspiration</strong>
+                        <small>Explore endless ideas</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="categories-section" id="categories">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">BROWSE COLLECTION</span>
+                    <h2>Explore Categories</h2>
+                </div>
+                <div class="category-list" id="categoryList">
+                    <button class="category active" data-category="All">All Images</button>
+                    <button class="category" data-category="Favorites">♥ Favorites</button>
+                    <button class="category" data-category="Portrait">Portrait</button>
+                    <button class="category" data-category="Nature">Nature & Travel</button>
+                    <button class="category" data-category="Love">Love & Family</button>
+                    <button class="category" data-category="Religious">Religious & Mythology</button>
+                    <button class="category" data-category="Cinematic">Cinematic</button>
+                    <button class="category" data-category="Creative">Creative</button>
+                    <button class="category" data-category="Video">AI Video Prompts</button>
+                </div>
+        </section>
+
+        <section class="gallery-section" id="explore">
+            <div class="gallery-heading">
+                <div>
+                    <span class="eyebrow">THE INSPIRATION LIBRARY</span>
+                    <h2>Discover AI Creations</h2>
+                    <p>Beautiful images. Powerful prompts. Endless creativity.</p>
+                </div>
+
+                <input type="search" id="searchInput"
+                       placeholder="Search images...">
+            </div>
+
+            <div class="image-grid" id="imageGrid"></div>
+
+            <p class="empty-message" id="emptyMessage" hidden>
+                No images found. Try another search.
+            </p>
+        </section>
+
+        <section class="join-section">
+            <span class="eyebrow">YOUR CREATIVE JOURNEY</span>
+            <h2>Turn your imagination into inspiration.</h2>
+            <p>Explore prompts and discover new creative possibilities.</p>
+            <a href="#explore" class="hero-button">Explore Now →</a>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">CYBER<span>AI</span></a>
+        <p>© 2026 CYBER AI. All rights reserved.</p>
+        <span>Made for creators ✦</span>
+    </footer>
+
+    <div class="modal" id="promptModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal">×</button>
+            <img id="modalImage" src="" alt="Selected AI inspiration">
+            <div class="modal-info">
+                <span class="eyebrow">IMAGE PROMPT</span>
+                <span class="modal-category" id="modalCategory"></span>
+                <h2 id="modalTitle">Image Title</h2>
+                <p id="modalPrompt"></p>
+                <button id="copyPrompt" class="hero-button">
+                    Copy Prompt ↗
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
